@@ -1,0 +1,10 @@
+# https://vudev.io.vn/robots.txt
+User-agent: *
+Allow: /
+Disallow: /includes/
+Disallow: /seed_database.php
+Disallow: /tmp_update_slug.php
+Disallow: /.env
+Disallow: /.htaccess
+
+Sitemap: https://vudev.io.vn/sitemap.xml

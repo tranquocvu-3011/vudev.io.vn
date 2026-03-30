@@ -1,0 +1,9 @@
+# VUDEV - Git Ignore
+.env
+*.log
+/tmp/
+/node_modules/
+.DS_Store
+Thumbs.db
+seed_database.php
+tmp_update_slug.php
